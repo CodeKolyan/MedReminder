@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">MedReminder</string>
+
+    <!-- Navigation -->
+    <string name="nav_take">Прием</string>
+    <string name="nav_plan">План</string>
+    <string name="nav_assess">Оценка</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Main Screen -->
+    <string name="header_my_meds">Мои лекарства</string>
+    <string name="advice_title">Совет дня</string>
+    <string name="advice_text">Старайтесь меньше бывать на улице в пик цветения и промывайте нос.</string>
+    <string name="fill_profile_title">Заполните профиль</string>
+    <string name="fill_profile_subtitle">Для персональных рекомендаций</string>
+    <string name="btn_add">ДОБАВИТЬ</string>
+    <string name="empty_list">Список пуст</string>
+    <string name="empty_list_hint">Нажмите \'+\', чтобы добавить\nлекарство</string>
+
+    <!-- Reminder Card -->
+    <string name="today">Сегодня</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="not_set">Не задано</string>
+    <string name="every_day">Каждый день</string>
+    <string name="every_other_day">Через день</string>
+
+    <!-- Plan Screen -->
+    <string name="header_schedule">График</string>
+    <string name="calendar">Календарь</string>
+    <string name="no_intakes">Приемов нет</string>
+    <string name="progress_title">Прогресс дня</string>
+    <string name="progress_status">Принято %1$d из %2$d лекарств</string>
+    <string name="streak_label">СЕРИЯ</string>
+    <string name="days_label">ДНЕЙ</string>
+
+    <!-- Well-being Screen -->
+    <string name="header_status">Состояние</string>
+    <string name="subtitle_diary">Дневник самочувствия</string>
+    <string name="how_do_you_feel">Как вы себя чувствуете?</string>
+    <string name="note_placeholder">Есть жалобы или изменения?</string>
+    <string name="btn_save">СОХРАНИТЬ</string>
+    <string name="history_label">ИСТОРИЯ</string>
+
+    <!-- Profile Screen -->
+    <string name="header_profile">Профиль</string>
+    <string name="medical_card_title">Ваша Медкарта</string>
+    <string name="medical_card_subtitle">Основные сведения для врачей</string>
+    <string name="label_fio">ФИО</string>
+    <string name="label_birth_date">Дата рождения</string>
+    <string name="label_gender">Пол</string>
+    <string name="label_blood_type">Группа крови</string>
+    <string name="label_weight">Вес (кг)</string>
+    <string name="label_height">Рост (см)</string>
+    <string name="label_allergies">Аллергии</string>
+    <string name="label_diseases">Заболевания</string>
+    <string name="emergency_contact_label">ЭКСТРЕННАЯ СВЯЗЬ</string>
+    <string name="label_phone">Номер телефона</string>
+    <string name="label_relation">Кем приходится (сын, жена...)</string>
+    <string name="edit_profile_title">Редактирование профиля</string>
+    <string name="edit_profile_subtitle">Заполните данные для медкарты</string>
+    <string name="btn_save_profile">СОХРАНИТЬ ПРОФИЛЬ</string>
+    <string name="btn_cancel">ОТМЕНА</string>
+    <string name="btn_close">ЗАКРЫТЬ</string>
+</resources>

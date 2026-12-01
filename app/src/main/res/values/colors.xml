@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryLight">#E3F2FD</color>
+    <color name="primaryMain">#1E88E5</color>
+    <color name="primaryDark">#1565C0</color>
+    <color name="secondaryMain">#64B5F6</color>
+    <color name="backgroundWhite">#FFFFFF</color>
+    <color name="surfaceLight">#F8FBFE</color>
+    <color name="textPrimary">#1A237E</color>
+    <color name="textSecondary">#546E7A</color>
+    <color name="accentSuccess">#43A047</color>
+    <color name="accentError">#E53935</color>
+    <color name="accentWarning">#FB8C00</color>
+
+    <!-- Legacy for Fullscreen -->
+    <color name="alert_background">#F0F7FF</color>
+    <color name="alert_text">#1A237E</color>
+    <color name="alert_time">#1E88E5</color>
+</resources>

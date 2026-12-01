@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основная тема приложения -->
+    <style name="Theme.MedReminder" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primaryMain</item>
+        <item name="android:statusBarColor">@color/backgroundWhite</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Тема для Splash Screen (загрузочного экрана) -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- Цвет фона загрузочного экрана -->
+        <item name="windowSplashScreenBackground">@color/backgroundWhite</item>
+        <!-- Иконка в центре (используем ваш мипмап) -->
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <!-- Тема, на которую переключится Android после загрузки -->
+        <item name="postSplashScreenTheme">@style/Theme.MedReminder</item>
+    </style>
+
+    <!-- Тема для полноэкранных алармов -->
+    <style name="Theme.MedReminder.Fullscreen" parent="Theme.MedReminder">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/alert_background</item>
+    </style>
+</resources>
